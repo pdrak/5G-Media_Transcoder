@@ -1,0 +1,6 @@
+export LD_LIBRARY_PATH=./;./transcoder_gpu "{}"
+
+export LD_LIBRARY_PATH=./;./transcoder_gpu "{\"textures_codec\":\"2\",\"quality\":\"3\"}"
+
+etc...
+

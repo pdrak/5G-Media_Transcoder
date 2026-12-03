@@ -1,0 +1,78 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\src\draco\mesh\corner_table.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\src\draco\mesh\mesh.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\src\draco\mesh\mesh_are_equivalent.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\src\draco\mesh\mesh_attribute_corner_table.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\src\draco\mesh\mesh_cleanup.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\src\draco\mesh\mesh_misc_functions.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\src\draco\mesh\mesh_stripifier.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\src\draco\mesh\triangle_soup_mesh_builder.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\src\draco\mesh\corner_table.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\src\draco\mesh\corner_table_iterators.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\src\draco\mesh\corner_table_traversal_processor.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\src\draco\mesh\edgebreaker_observer.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\src\draco\mesh\edgebreaker_traverser.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\src\draco\mesh\mesh.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\src\draco\mesh\mesh_are_equivalent.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\src\draco\mesh\mesh_attribute_corner_table.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\src\draco\mesh\mesh_cleanup.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\src\draco\mesh\mesh_misc_functions.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\src\draco\mesh\mesh_stripifier.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\src\draco\mesh\triangle_soup_mesh_builder.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{E46D24DB-91B9-308A-80EA-EB6096ECC674}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{A45AD710-E440-3E0B-A76E-AAF0D84B6449}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

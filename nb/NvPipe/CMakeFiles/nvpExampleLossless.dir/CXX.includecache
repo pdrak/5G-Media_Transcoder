@@ -1,0 +1,40 @@
+#IncludeRegexLine: ^[ 	]*#[ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/home/drak/Git/Transcoder/deps/NvPipe-master/examples/lossless.cpp
+NvPipe.h
+-
+iostream
+-
+iomanip
+-
+vector
+-
+utils.h
+/home/drak/Git/Transcoder/deps/NvPipe-master/examples/utils.h
+
+/home/drak/Git/Transcoder/deps/NvPipe-master/examples/utils.h
+string
+-
+fstream
+-
+vector
+-
+chrono
+-
+iostream
+-
+iomanip
+-
+
+include/NvPipe.h
+stdlib.h
+-
+stdint.h
+-
+

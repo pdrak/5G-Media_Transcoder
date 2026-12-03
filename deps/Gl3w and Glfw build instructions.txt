@@ -1,0 +1,4 @@
+1) Use cmake and config CMAKE_INSTALL_PREFIX to point to the newely created binaries directory. Press configure.
+2) Get into this directory. open terminal and type $ make
+3) One creates a static library which will be used to link your projects to, the other creates a .c file which you need to embed to your projects to work.
+4) Finally, you need to add -ldl -lX11 to your linker options

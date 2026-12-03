@@ -1,0 +1,5 @@
+D:/Drakoulis/Local/Git/Transcoder/vs/Corto/CMakeFiles/INSTALL.dir
+D:/Drakoulis/Local/Git/Transcoder/vs/Corto/CMakeFiles/cortolib.dir
+D:/Drakoulis/Local/Git/Transcoder/vs/Corto/CMakeFiles/cortoexe.dir
+D:/Drakoulis/Local/Git/Transcoder/vs/Corto/CMakeFiles/ALL_BUILD.dir
+D:/Drakoulis/Local/Git/Transcoder/vs/Corto/CMakeFiles/ZERO_CHECK.dir

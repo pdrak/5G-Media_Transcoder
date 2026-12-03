@@ -1,0 +1,42 @@
+#IncludeRegexLine: ^[ 	]*#[ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/home/drak/Git/Transcoder/deps/libjpeg-turbo-master/jinclude.h
+jconfig.h
+/home/drak/Git/Transcoder/deps/libjpeg-turbo-master/jconfig.h
+stddef.h
+-
+stdlib.h
+-
+sys/types.h
+-
+stdio.h
+-
+strings.h
+-
+string.h
+-
+
+/home/drak/Git/Transcoder/deps/libjpeg-turbo-master/wrjpgcom.c
+jinclude.h
+/home/drak/Git/Transcoder/deps/libjpeg-turbo-master/jinclude.h
+ctype.h
+-
+fcntl.h
+-
+io.h
+-
+SIOUX.h
+-
+console.h
+-
+console.h
+-
+
+jconfig.h
+

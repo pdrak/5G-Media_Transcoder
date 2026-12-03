@@ -1,0 +1,72 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 14
+VisualStudioVersion = 14.0.25420.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "net_test", "net_test\net_test.vcxproj", "{B0F20137-7231-4EE7-A0DD-995121BE0786}"
+	ProjectSection(ProjectDependencies) = postProject
+		{1A8A5978-D3F2-484F-A9C2-E87B10593C23} = {1A8A5978-D3F2-484F-A9C2-E87B10593C23}
+		{1471E6E8-84B9-416B-A9BA-99FBD879575A} = {1471E6E8-84B9-416B-A9BA-99FBD879575A}
+		{144C2BEA-9887-4A09-B010-F9BE5C6C4721} = {144C2BEA-9887-4A09-B010-F9BE5C6C4721}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "common", "common\common.vcxproj", "{1A8A5978-D3F2-484F-A9C2-E87B10593C23}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "bsock_async", "bsock_async\bsock_async.vcxproj", "{144C2BEA-9887-4A09-B010-F9BE5C6C4721}"
+	ProjectSection(ProjectDependencies) = postProject
+		{1A8A5978-D3F2-484F-A9C2-E87B10593C23} = {1A8A5978-D3F2-484F-A9C2-E87B10593C23}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "trans_net", "trans_net\trans_net.vcxproj", "{1471E6E8-84B9-416B-A9BA-99FBD879575A}"
+	ProjectSection(ProjectDependencies) = postProject
+		{1A8A5978-D3F2-484F-A9C2-E87B10593C23} = {1A8A5978-D3F2-484F-A9C2-E87B10593C23}
+		{144C2BEA-9887-4A09-B010-F9BE5C6C4721} = {144C2BEA-9887-4A09-B010-F9BE5C6C4721}
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "lib", "lib", "{2AEFCD65-4FF9-493D-868A-CB4B41449688}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "test", "test", "{BD469979-D02E-446B-B858-80122957A181}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B0F20137-7231-4EE7-A0DD-995121BE0786}.Debug|x64.ActiveCfg = Debug|x64
+		{B0F20137-7231-4EE7-A0DD-995121BE0786}.Debug|x64.Build.0 = Debug|x64
+		{B0F20137-7231-4EE7-A0DD-995121BE0786}.Debug|x86.ActiveCfg = Debug|x64
+		{B0F20137-7231-4EE7-A0DD-995121BE0786}.Release|x64.ActiveCfg = Release|x64
+		{B0F20137-7231-4EE7-A0DD-995121BE0786}.Release|x64.Build.0 = Release|x64
+		{B0F20137-7231-4EE7-A0DD-995121BE0786}.Release|x86.ActiveCfg = Release|x64
+		{1A8A5978-D3F2-484F-A9C2-E87B10593C23}.Debug|x64.ActiveCfg = Debug|x64
+		{1A8A5978-D3F2-484F-A9C2-E87B10593C23}.Debug|x64.Build.0 = Debug|x64
+		{1A8A5978-D3F2-484F-A9C2-E87B10593C23}.Debug|x86.ActiveCfg = Debug|x64
+		{1A8A5978-D3F2-484F-A9C2-E87B10593C23}.Release|x64.ActiveCfg = Release|x64
+		{1A8A5978-D3F2-484F-A9C2-E87B10593C23}.Release|x64.Build.0 = Release|x64
+		{1A8A5978-D3F2-484F-A9C2-E87B10593C23}.Release|x86.ActiveCfg = Release|x64
+		{144C2BEA-9887-4A09-B010-F9BE5C6C4721}.Debug|x64.ActiveCfg = Debug|x64
+		{144C2BEA-9887-4A09-B010-F9BE5C6C4721}.Debug|x64.Build.0 = Debug|x64
+		{144C2BEA-9887-4A09-B010-F9BE5C6C4721}.Debug|x86.ActiveCfg = Debug|x64
+		{144C2BEA-9887-4A09-B010-F9BE5C6C4721}.Release|x64.ActiveCfg = Release|x64
+		{144C2BEA-9887-4A09-B010-F9BE5C6C4721}.Release|x64.Build.0 = Release|x64
+		{144C2BEA-9887-4A09-B010-F9BE5C6C4721}.Release|x86.ActiveCfg = Release|x64
+		{1471E6E8-84B9-416B-A9BA-99FBD879575A}.Debug|x64.ActiveCfg = Debug|x64
+		{1471E6E8-84B9-416B-A9BA-99FBD879575A}.Debug|x64.Build.0 = Debug|x64
+		{1471E6E8-84B9-416B-A9BA-99FBD879575A}.Debug|x86.ActiveCfg = Debug|x64
+		{1471E6E8-84B9-416B-A9BA-99FBD879575A}.Release|x64.ActiveCfg = Release|x64
+		{1471E6E8-84B9-416B-A9BA-99FBD879575A}.Release|x64.Build.0 = Release|x64
+		{1471E6E8-84B9-416B-A9BA-99FBD879575A}.Release|x86.ActiveCfg = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{B0F20137-7231-4EE7-A0DD-995121BE0786} = {BD469979-D02E-446B-B858-80122957A181}
+		{1A8A5978-D3F2-484F-A9C2-E87B10593C23} = {2AEFCD65-4FF9-493D-868A-CB4B41449688}
+		{144C2BEA-9887-4A09-B010-F9BE5C6C4721} = {2AEFCD65-4FF9-493D-868A-CB4B41449688}
+		{1471E6E8-84B9-416B-A9BA-99FBD879575A} = {2AEFCD65-4FF9-493D-868A-CB4B41449688}
+	EndGlobalSection
+EndGlobal

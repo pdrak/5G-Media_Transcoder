@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\src\draco\compression\encode.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\src\draco\compression\expert_encode.cc">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\src\draco\compression\encode.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\src\draco\compression\encode_base.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\src\draco\compression\expert_encode.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{E46D24DB-91B9-308A-80EA-EB6096ECC674}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{A45AD710-E440-3E0B-A76E-AAF0D84B6449}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,98 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\simd\CMakeLists.txt" />
+    <CustomBuild Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\938859e041084eeae72a0a377db0664f\jsimdcpu.asm.obj.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\938859e041084eeae72a0a377db0664f\jfdctflt-sse.asm.obj.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\938859e041084eeae72a0a377db0664f\jccolor-sse2.asm.obj.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\938859e041084eeae72a0a377db0664f\jcgray-sse2.asm.obj.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\938859e041084eeae72a0a377db0664f\jchuff-sse2.asm.obj.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\938859e041084eeae72a0a377db0664f\jcphuff-sse2.asm.obj.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\938859e041084eeae72a0a377db0664f\jcsample-sse2.asm.obj.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\938859e041084eeae72a0a377db0664f\jdcolor-sse2.asm.obj.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\938859e041084eeae72a0a377db0664f\jdmerge-sse2.asm.obj.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\938859e041084eeae72a0a377db0664f\jdsample-sse2.asm.obj.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\938859e041084eeae72a0a377db0664f\jfdctfst-sse2.asm.obj.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\938859e041084eeae72a0a377db0664f\jfdctint-sse2.asm.obj.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\938859e041084eeae72a0a377db0664f\jidctflt-sse2.asm.obj.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\938859e041084eeae72a0a377db0664f\jidctfst-sse2.asm.obj.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\938859e041084eeae72a0a377db0664f\jidctint-sse2.asm.obj.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\938859e041084eeae72a0a377db0664f\jidctred-sse2.asm.obj.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\938859e041084eeae72a0a377db0664f\jquantf-sse2.asm.obj.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\938859e041084eeae72a0a377db0664f\jquanti-sse2.asm.obj.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\938859e041084eeae72a0a377db0664f\jccolor-avx2.asm.obj.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\938859e041084eeae72a0a377db0664f\jcgray-avx2.asm.obj.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\938859e041084eeae72a0a377db0664f\jcsample-avx2.asm.obj.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\938859e041084eeae72a0a377db0664f\jdcolor-avx2.asm.obj.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\938859e041084eeae72a0a377db0664f\jdmerge-avx2.asm.obj.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\938859e041084eeae72a0a377db0664f\jdsample-avx2.asm.obj.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\938859e041084eeae72a0a377db0664f\jfdctint-avx2.asm.obj.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\938859e041084eeae72a0a377db0664f\jidctint-avx2.asm.obj.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\938859e041084eeae72a0a377db0664f\jquanti-avx2.asm.obj.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\490e495de6428f4b562967aa84b54b19\simd-objs.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\simd\CMakeFiles\simd-objs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{49961E54-1244-320F-A38F-F77A78276BB9}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

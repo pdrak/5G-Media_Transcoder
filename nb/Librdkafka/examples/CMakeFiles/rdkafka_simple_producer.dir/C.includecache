@@ -1,0 +1,32 @@
+#IncludeRegexLine: ^[ 	]*#[ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/home/drak/Git/Transcoder/deps/librdkafka-master/examples/rdkafka_simple_producer.c
+stdio.h
+-
+signal.h
+-
+string.h
+-
+rdkafka.h
+/home/drak/Git/Transcoder/deps/librdkafka-master/examples/rdkafka.h
+
+/home/drak/Git/Transcoder/deps/librdkafka-master/src/rdkafka.h
+stdio.h
+-
+inttypes.h
+-
+sys/types.h
+-
+basetsd.h
+-
+Winsock2.h
+-
+sys/socket.h
+-
+

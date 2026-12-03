@@ -1,0 +1,10 @@
+1) For errors of the kind "requires compiler and library support for the ISO C++ 2011"
+project properties and then Code Assistance->C++ Compiler. In C++ Standard select C++14.
+If after step 1 NetBeans can not find shared pointers etc, go to
+Tools -> Options -> C/C++ -> Code Assistance -> C++ -> Macro Definitions
+and change the macro __cplusplus=199711L to value 201103L
+
+2) It needs to add at Properties/Run/Environemnt the variable
+name: LD_LIBRARY_PATH 
+value: $LD_LIBRARY_PATH:/usr/local/cuda/lib64
+

@@ -1,0 +1,271 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{54580659-4577-3FF1-8BBB-449CF5277A9C}</ProjectGuid>
+    <WindowsTargetPlatformVersion>10.0.16299.0</WindowsTargetPlatformVersion>
+    <Keyword>Win32Proj</Keyword>
+    <Platform>x64</Platform>
+    <ProjectName>installer</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+    <Import Project="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\installer.dir\nasm.props" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\CMakeLists.txt">
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule D:/Drakoulis/Local/Git/Transcoder/deps/libjpeg-turbo-master/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -HD:/Drakoulis/Local/Git/Transcoder/deps/libjpeg-turbo-master -BD:/Drakoulis/Local/Git/Transcoder/vs/Turbojpeg --check-stamp-file D:/Drakoulis/Local/Git/Transcoder/vs/Turbojpeg/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/Drakoulis/Local/Git/Transcoder/deps/libjpeg-turbo-master/CMakeLists.txt;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\CMakeLists.txt;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\3.9.2\CMakeSystem.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeSystemSpecificInitialize.cmake;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\3.9.2\CMakeCCompiler.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Platform\WindowsPaths.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Platform\Windows-MSVC.cmake;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\3.9.2\CMakeRCCompiler.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeCommonLanguageInclude.cmake;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\cmakescripts\GNUInstallDirs.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckIncludeFiles.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckTypeSize.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckIncludeFile.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckIncludeFileCXX.cmake;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\win\jconfig.h.in;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\jconfigint.h.in;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\tjbenchtest.in;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\tjexampletest.in;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\cmakescripts\BuildPackages.cmake;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\release\installer.nsi.in;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\release\maketarball.in;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\release\libjpeg.pc.in;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\release\libturbojpeg.pc.in;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\cmakescripts\cmake_uninstall.cmake.in;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\CMakeLists.txt;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule D:/Drakoulis/Local/Git/Transcoder/deps/libjpeg-turbo-master/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -HD:/Drakoulis/Local/Git/Transcoder/deps/libjpeg-turbo-master -BD:/Drakoulis/Local/Git/Transcoder/vs/Turbojpeg --check-stamp-file D:/Drakoulis/Local/Git/Transcoder/vs/Turbojpeg/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/Drakoulis/Local/Git/Transcoder/deps/libjpeg-turbo-master/CMakeLists.txt;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\CMakeLists.txt;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\3.9.2\CMakeSystem.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeSystemSpecificInitialize.cmake;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\3.9.2\CMakeCCompiler.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Platform\WindowsPaths.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Platform\Windows-MSVC.cmake;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\3.9.2\CMakeRCCompiler.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeCommonLanguageInclude.cmake;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\cmakescripts\GNUInstallDirs.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckIncludeFiles.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckTypeSize.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckIncludeFile.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckIncludeFileCXX.cmake;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\win\jconfig.h.in;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\jconfigint.h.in;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\tjbenchtest.in;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\tjexampletest.in;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\cmakescripts\BuildPackages.cmake;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\release\installer.nsi.in;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\release\maketarball.in;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\release\libjpeg.pc.in;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\release\libturbojpeg.pc.in;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\cmakescripts\cmake_uninstall.cmake.in;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\CMakeLists.txt;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule D:/Drakoulis/Local/Git/Transcoder/deps/libjpeg-turbo-master/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -HD:/Drakoulis/Local/Git/Transcoder/deps/libjpeg-turbo-master -BD:/Drakoulis/Local/Git/Transcoder/vs/Turbojpeg --check-stamp-file D:/Drakoulis/Local/Git/Transcoder/vs/Turbojpeg/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/Drakoulis/Local/Git/Transcoder/deps/libjpeg-turbo-master/CMakeLists.txt;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\CMakeLists.txt;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\3.9.2\CMakeSystem.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeSystemSpecificInitialize.cmake;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\3.9.2\CMakeCCompiler.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Platform\WindowsPaths.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Platform\Windows-MSVC.cmake;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\3.9.2\CMakeRCCompiler.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeCommonLanguageInclude.cmake;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\cmakescripts\GNUInstallDirs.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckIncludeFiles.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckTypeSize.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckIncludeFile.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckIncludeFileCXX.cmake;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\win\jconfig.h.in;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\jconfigint.h.in;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\tjbenchtest.in;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\tjexampletest.in;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\cmakescripts\BuildPackages.cmake;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\release\installer.nsi.in;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\release\maketarball.in;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\release\libjpeg.pc.in;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\release\libturbojpeg.pc.in;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\cmakescripts\cmake_uninstall.cmake.in;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\CMakeLists.txt;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule D:/Drakoulis/Local/Git/Transcoder/deps/libjpeg-turbo-master/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -HD:/Drakoulis/Local/Git/Transcoder/deps/libjpeg-turbo-master -BD:/Drakoulis/Local/Git/Transcoder/vs/Turbojpeg --check-stamp-file D:/Drakoulis/Local/Git/Transcoder/vs/Turbojpeg/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/Drakoulis/Local/Git/Transcoder/deps/libjpeg-turbo-master/CMakeLists.txt;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\CMakeLists.txt;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\3.9.2\CMakeSystem.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeSystemSpecificInitialize.cmake;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\3.9.2\CMakeCCompiler.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Platform\WindowsPaths.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Platform\Windows-MSVC.cmake;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\3.9.2\CMakeRCCompiler.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeCommonLanguageInclude.cmake;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\cmakescripts\GNUInstallDirs.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckIncludeFiles.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckTypeSize.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckIncludeFile.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckIncludeFileCXX.cmake;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\win\jconfig.h.in;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\jconfigint.h.in;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\tjbenchtest.in;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\tjexampletest.in;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\cmakescripts\BuildPackages.cmake;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\release\installer.nsi.in;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\release\maketarball.in;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\release\libjpeg.pc.in;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\release\libturbojpeg.pc.in;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\cmakescripts\cmake_uninstall.cmake.in;D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\CMakeLists.txt;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\3cf2cb4e6f7d668c57f769f3be9de56f\installer.rule">
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'"></Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+makensis -nocd -DWIN64 -DBUILDDIR=$(Configuration)\ installer.nsi
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/Drakoulis/Local/Git/Transcoder/vs/Turbojpeg/CMakeFiles/3cf2cb4e6f7d668c57f769f3be9de56f/installer.rule;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\Debug\jpeg62.dll;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\Debug\jpeg-static.lib;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\Debug\turbojpeg.dll;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\Debug\turbojpeg-static.lib;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\Debug\rdjpgcom.exe;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\Debug\wrjpgcom.exe;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\Debug\cjpeg.exe;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\Debug\djpeg.exe;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\Debug\jpegtran.exe;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\Debug\tjbench.exe;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\installer</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'"></Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+makensis -nocd -DWIN64 -DBUILDDIR=$(Configuration)\ installer.nsi
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/Drakoulis/Local/Git/Transcoder/vs/Turbojpeg/CMakeFiles/3cf2cb4e6f7d668c57f769f3be9de56f/installer.rule;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\Release\jpeg62.dll;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\Release\jpeg-static.lib;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\Release\turbojpeg.dll;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\Release\turbojpeg-static.lib;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\Release\rdjpgcom.exe;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\Release\wrjpgcom.exe;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\Release\cjpeg.exe;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\Release\djpeg.exe;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\Release\jpegtran.exe;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\Release\tjbench.exe;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\installer</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'"></Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+makensis -nocd -DWIN64 -DBUILDDIR=$(Configuration)\ installer.nsi
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/Drakoulis/Local/Git/Transcoder/vs/Turbojpeg/CMakeFiles/3cf2cb4e6f7d668c57f769f3be9de56f/installer.rule;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\MinSizeRel\jpeg62.dll;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\MinSizeRel\jpeg-static.lib;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\MinSizeRel\turbojpeg.dll;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\MinSizeRel\turbojpeg-static.lib;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\MinSizeRel\rdjpgcom.exe;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\MinSizeRel\wrjpgcom.exe;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\MinSizeRel\cjpeg.exe;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\MinSizeRel\djpeg.exe;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\MinSizeRel\jpegtran.exe;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\MinSizeRel\tjbench.exe;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\installer</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'"></Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+makensis -nocd -DWIN64 -DBUILDDIR=$(Configuration)\ installer.nsi
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/Drakoulis/Local/Git/Transcoder/vs/Turbojpeg/CMakeFiles/3cf2cb4e6f7d668c57f769f3be9de56f/installer.rule;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\RelWithDebInfo\jpeg62.dll;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\RelWithDebInfo\jpeg-static.lib;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\RelWithDebInfo\turbojpeg.dll;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\RelWithDebInfo\turbojpeg-static.lib;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\RelWithDebInfo\rdjpgcom.exe;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\RelWithDebInfo\wrjpgcom.exe;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\RelWithDebInfo\cjpeg.exe;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\RelWithDebInfo\djpeg.exe;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\RelWithDebInfo\jpegtran.exe;D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\RelWithDebInfo\tjbench.exe;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\installer</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\installer" />
+    <None Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\installer.nsi" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\ZERO_CHECK.vcxproj">
+      <Project>{95D5393C-3E7E-3F43-94B5-CC1B262E055C}</Project>
+      <Name>ZERO_CHECK</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\sharedlib\cjpeg.vcxproj">
+      <Project>{8A17F02F-7246-3C17-AA71-D9673C55E0D8}</Project>
+      <Name>cjpeg</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\sharedlib\djpeg.vcxproj">
+      <Project>{7B168934-38F8-34C0-9E93-527B181DC832}</Project>
+      <Name>djpeg</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\sharedlib\jpeg.vcxproj">
+      <Project>{CF22DC9A-083B-3499-B42D-1E288F4CD56C}</Project>
+      <Name>jpeg</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\jpeg-static.vcxproj">
+      <Project>{9EC564D8-31C6-3527-85C5-A60D0EA93FA6}</Project>
+      <Name>jpeg-static</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\sharedlib\jpegtran.vcxproj">
+      <Project>{E3CDB060-2EAB-3284-9B82-C6D16C607491}</Project>
+      <Name>jpegtran</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\rdjpgcom.vcxproj">
+      <Project>{22B861FA-4C91-347F-BC3A-2B3620A228EC}</Project>
+      <Name>rdjpgcom</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\tjbench.vcxproj">
+      <Project>{B60B7066-BA32-3351-8E82-09395B8099E3}</Project>
+      <Name>tjbench</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\turbojpeg.vcxproj">
+      <Project>{35E3F062-E010-3521-A1B6-921EEDC3193D}</Project>
+      <Name>turbojpeg</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\turbojpeg-static.vcxproj">
+      <Project>{AE8DB326-3A51-3A2C-B171-F03C7104672C}</Project>
+      <Name>turbojpeg-static</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\wrjpgcom.vcxproj">
+      <Project>{C49E0619-C171-3D3A-8107-E15DF16CAA56}</Project>
+      <Name>wrjpgcom</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+    <Import Project="C:\Program Files\CMake\share\cmake-3.9\Templates\MSBuild\nasm.targets" />
+  </ImportGroup>
+</Project>

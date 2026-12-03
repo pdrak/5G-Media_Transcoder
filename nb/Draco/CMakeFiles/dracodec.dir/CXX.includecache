@@ -1,0 +1,18 @@
+#IncludeRegexLine: ^[ 	]*#[ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/home/drak/Git/Transcoder/deps/draco-master/src/draco/core/draco_version.h
+
+/home/drak/Git/Transcoder/nb/Draco/draco_version.cc
+draco_version.h
+/home/drak/Git/Transcoder/nb/Draco/draco_version.h
+
+/home/drak/Git/Transcoder/nb/Draco/draco_version.h
+draco/core/draco_version.h
+/home/drak/Git/Transcoder/nb/Draco/draco/core/draco_version.h
+

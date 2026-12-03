@@ -1,0 +1,1 @@
+/usr/bin/c++      CMakeFiles/kafkatest_verifiable_client.dir/kafkatest_verifiable_client.cpp.o  -o kafkatest_verifiable_client -rdynamic ../src-cpp/librdkafka++.so.1 ../src/librdkafka.so.1 -lpthread -ldl -Wl,-rpath,/home/drak/Git/Transcoder/nb/Librdkafka/src-cpp:/home/drak/Git/Transcoder/nb/Librdkafka/src 

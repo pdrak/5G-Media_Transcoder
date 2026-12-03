@@ -1,0 +1,404 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configurationDescriptor version="100">
+  <logicalFolder name="root" displayName="root" projectFiles="true" kind="ROOT">
+    <logicalFolder name="HeaderFiles"
+                   displayName="Header Files"
+                   projectFiles="true">
+      <itemPath>../../include/CPUImageTranscoder.h</itemPath>
+      <itemPath>../../include/CameraParams.h</itemPath>
+      <itemPath>../../include/CortoTranscoder.h</itemPath>
+      <itemPath>../../include/CortoTranscoderExtra.h</itemPath>
+      <itemPath>../../include/DracoTranscoder.h</itemPath>
+      <itemPath>../../include/DracoTranscoderExtra.h</itemPath>
+      <itemPath>../../include/EnumToStr.h</itemPath>
+      <itemPath>../../include/GPUImageTranscoder.h</itemPath>
+      <itemPath>../../include/GPUVideoTranscoder.h</itemPath>
+      <itemPath>../../include/ImageTools.h</itemPath>
+      <itemPath>../../include/ImageTranscoder.h</itemPath>
+      <itemPath>../../include/MeshTranscoder.h</itemPath>
+      <itemPath>../../include/OpenctmTranscoder.h</itemPath>
+      <itemPath>../../include/OpenctmTranscoderExtra.h</itemPath>
+      <itemPath>../../include/StopWatch.h</itemPath>
+      <itemPath>../../include/TranStats.h</itemPath>
+      <itemPath>../../include/TranStruct.h</itemPath>
+      <itemPath>../../include/Watchdog.h</itemPath>
+      <itemPath>../../include/customCTMLoadBuffer.h</itemPath>
+      <itemPath>../../include/images_comp_type.h</itemPath>
+      <itemPath>../../include/images_processing_unit.h</itemPath>
+      <itemPath>../../include/mesh_codec_type.h</itemPath>
+      <itemPath>../../include/networking_kafka_consumer.h</itemPath>
+      <itemPath>../../include/networking_kafka_producer.h</itemPath>
+    </logicalFolder>
+    <logicalFolder name="ResourceFiles"
+                   displayName="Resource Files"
+                   projectFiles="true">
+    </logicalFolder>
+    <logicalFolder name="SourceFiles"
+                   displayName="Source Files"
+                   projectFiles="true">
+      <itemPath>../../src/CPUImageTranscoder.cpp</itemPath>
+      <itemPath>../../src/CortoTranscoder.cpp</itemPath>
+      <itemPath>../../src/CortoTranscoderExtra.cpp</itemPath>
+      <itemPath>../../src/DracoTranscoder.cpp</itemPath>
+      <itemPath>../../src/DracoTranscoderExtra.cpp</itemPath>
+      <itemPath>../../src/GPUImageTranscoder.cpp</itemPath>
+      <itemPath>../../src/GPUVideoTranscoder.cpp</itemPath>
+      <itemPath>../../src/JPEGCompressor.cpp</itemPath>
+      <itemPath>../../src/NppJpegCoder.cpp</itemPath>
+      <itemPath>../../src/OpenctmTranscoder.cpp</itemPath>
+      <itemPath>../../src/OpenctmTranscoderExtra.cpp</itemPath>
+      <itemPath>../../src/StopWatch.cpp</itemPath>
+      <itemPath>../../src/TranStats.cpp</itemPath>
+      <itemPath>../../src/TranStruct.cpp</itemPath>
+      <itemPath>../../src/tests/main_transcoder_multiple_qualities.cpp</itemPath>
+      <itemPath>../../src/stbimage_impl.cpp</itemPath>
+    </logicalFolder>
+    <logicalFolder name="TestFiles"
+                   displayName="Test Files"
+                   projectFiles="false"
+                   kind="TEST_LOGICAL_FOLDER">
+    </logicalFolder>
+    <logicalFolder name="ExternalFiles"
+                   displayName="Important Files"
+                   projectFiles="false"
+                   kind="IMPORTANT_FILES_FOLDER">
+      <itemPath>Makefile</itemPath>
+    </logicalFolder>
+  </logicalFolder>
+  <sourceRootList>
+    <Elem>../../src</Elem>
+  </sourceRootList>
+  <projectmakefile>Makefile</projectmakefile>
+  <confs>
+    <conf name="Debug" type="1">
+      <toolsSet>
+        <compilerSet>default</compilerSet>
+        <dependencyChecking>true</dependencyChecking>
+        <rebuildPropChanged>false</rebuildPropChanged>
+      </toolsSet>
+      <compileType>
+        <ccTool>
+          <standard>11</standard>
+          <incDir>
+            <pElem>../../include</pElem>
+            <pElem>../../deps</pElem>
+            <pElem>../../deps/draco-master/src</pElem>
+            <pElem>../../deps/librdkafka-master/src</pElem>
+            <pElem>../../deps/rapidjson-master/include</pElem>
+            <pElem>../NvPipe/include</pElem>
+            <pElem>/usr/local/cuda/include</pElem>
+            <pElem>/usr/local/cuda/samples/common/inc</pElem>
+            <pElem>/usr/local/cuda/samples/7_CUDALibraries/common/FreeImage/include</pElem>
+          </incDir>
+          <preprocessorList>
+            <Elem>USE_GPU</Elem>
+          </preprocessorList>
+          <warningLevel>0</warningLevel>
+        </ccTool>
+        <linkerTool>
+          <linkerDynSerch>
+            <pElem>../Librdkafka/src</pElem>
+            <pElem>../NvPipe</pElem>
+          </linkerDynSerch>
+          <linkerLibItems>
+            <linkerLibFileItem>../Corto/libcorto.a</linkerLibFileItem>
+            <linkerLibFileItem>../Draco/libdraco.a</linkerLibFileItem>
+            <linkerLibFileItem>../../../../boost_1_66_0/stage/lib/libboost_system.a</linkerLibFileItem>
+            <linkerLibFileItem>../../deps/precompiled/libSimd.a</linkerLibFileItem>
+            <linkerLibFileItem>../Turbojpeg/libturbojpeg.a</linkerLibFileItem>
+            <linkerLibFileItem>../../deps/precompiled/libOpenCtmLZ4.a</linkerLibFileItem>
+            <linkerLibFileItem>../Librdkafka/src/librdkafka.so</linkerLibFileItem>
+            <linkerLibFileItem>../../../../boost_1_66_0/stage/lib/libboost_filesystem.a</linkerLibFileItem>
+            <linkerLibFileItem>/usr/local/cuda/lib64/libcudart.so</linkerLibFileItem>
+            <linkerLibFileItem>/usr/local/cuda/lib64/libnppicc.so</linkerLibFileItem>
+            <linkerLibFileItem>/usr/local/cuda/lib64/libnppc.so</linkerLibFileItem>
+            <linkerLibFileItem>/usr/local/cuda/lib64/libnppicom.so</linkerLibFileItem>
+            <linkerLibFileItem>/usr/local/cuda/lib64/libnppig.so</linkerLibFileItem>
+            <linkerLibFileItem>/usr/local/cuda/lib64/libnppisu.so</linkerLibFileItem>
+            <linkerLibFileItem>../NvPipe/libNvPipe.so</linkerLibFileItem>
+            <linkerLibFileItem>/usr/lib/x86_64-linux-gnu/libpthread.so</linkerLibFileItem>
+            <linkerLibFileItem>../trans_net/dist/Debug/GNU-Linux/libtrans_net.a</linkerLibFileItem>
+            <linkerLibFileItem>../bsock_async/dist/Debug/GNU-Linux/libbsock_async.a</linkerLibFileItem>
+          </linkerLibItems>
+        </linkerTool>
+      </compileType>
+      <item path="../../include/CPUImageTranscoder.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="../../include/CameraParams.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="../../include/CortoTranscoder.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="../../include/CortoTranscoderExtra.h"
+            ex="false"
+            tool="3"
+            flavor2="0">
+      </item>
+      <item path="../../include/DracoTranscoder.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="../../include/DracoTranscoderExtra.h"
+            ex="false"
+            tool="3"
+            flavor2="0">
+      </item>
+      <item path="../../include/EnumToStr.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="../../include/GPUImageTranscoder.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="../../include/GPUVideoTranscoder.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="../../include/ImageTools.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="../../include/ImageTranscoder.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="../../include/MeshTranscoder.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="../../include/OpenctmTranscoder.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="../../include/OpenctmTranscoderExtra.h"
+            ex="false"
+            tool="3"
+            flavor2="0">
+      </item>
+      <item path="../../include/StopWatch.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="../../include/TranStats.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="../../include/TranStruct.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="../../include/Watchdog.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="../../include/customCTMLoadBuffer.h"
+            ex="false"
+            tool="3"
+            flavor2="0">
+      </item>
+      <item path="../../include/images_comp_type.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="../../include/images_processing_unit.h"
+            ex="false"
+            tool="3"
+            flavor2="0">
+      </item>
+      <item path="../../include/mesh_codec_type.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="../../include/networking_kafka_consumer.h"
+            ex="false"
+            tool="3"
+            flavor2="0">
+      </item>
+      <item path="../../include/networking_kafka_producer.h"
+            ex="false"
+            tool="3"
+            flavor2="0">
+      </item>
+      <item path="../../src/CPUImageTranscoder.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="../../src/CortoTranscoder.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="../../src/CortoTranscoderExtra.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="../../src/DracoTranscoder.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="../../src/DracoTranscoderExtra.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="../../src/GPUImageTranscoder.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="../../src/GPUVideoTranscoder.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="../../src/JPEGCompressor.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="../../src/NppJpegCoder.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="../../src/OpenctmTranscoder.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="../../src/OpenctmTranscoderExtra.cpp"
+            ex="false"
+            tool="1"
+            flavor2="0">
+      </item>
+      <item path="../../src/StopWatch.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="../../src/TranStats.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="../../src/TranStruct.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="../../src/stbimage_impl.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="../../src/tests/main_transcoder_multiple_qualities.cpp"
+            ex="false"
+            tool="1"
+            flavor2="0">
+      </item>
+    </conf>
+    <conf name="Release" type="1">
+      <toolsSet>
+        <compilerSet>default</compilerSet>
+        <dependencyChecking>true</dependencyChecking>
+        <rebuildPropChanged>false</rebuildPropChanged>
+      </toolsSet>
+      <compileType>
+        <cTool>
+          <developmentMode>5</developmentMode>
+        </cTool>
+        <ccTool>
+          <developmentMode>5</developmentMode>
+          <standard>11</standard>
+          <incDir>
+            <pElem>../../include</pElem>
+            <pElem>../../deps</pElem>
+            <pElem>../../deps/draco-master/src</pElem>
+            <pElem>../../deps/librdkafka-master/src</pElem>
+            <pElem>../../deps/rapidjson-master/include</pElem>
+            <pElem>../NvPipe/include</pElem>
+            <pElem>/usr/local/cuda/include</pElem>
+            <pElem>/usr/local/cuda/samples/common/inc</pElem>
+            <pElem>/usr/local/cuda/samples/7_CUDALibraries/common/FreeImage/include</pElem>
+          </incDir>
+          <preprocessorList>
+            <Elem>USE_GPU</Elem>
+          </preprocessorList>
+          <warningLevel>0</warningLevel>
+        </ccTool>
+        <fortranCompilerTool>
+          <developmentMode>5</developmentMode>
+        </fortranCompilerTool>
+        <asmTool>
+          <developmentMode>5</developmentMode>
+        </asmTool>
+        <linkerTool>
+          <linkerDynSerch>
+            <pElem>../Librdkafka/src</pElem>
+            <pElem>../NvPipe</pElem>
+          </linkerDynSerch>
+          <linkerLibItems>
+            <linkerLibFileItem>../Corto/libcorto.a</linkerLibFileItem>
+            <linkerLibFileItem>../Draco/libdraco.a</linkerLibFileItem>
+            <linkerLibFileItem>../../../../boost_1_66_0/stage/lib/libboost_system.a</linkerLibFileItem>
+            <linkerLibFileItem>../../deps/precompiled/libSimd.a</linkerLibFileItem>
+            <linkerLibFileItem>../Turbojpeg/libturbojpeg.a</linkerLibFileItem>
+            <linkerLibFileItem>../../deps/precompiled/libOpenCtmLZ4.a</linkerLibFileItem>
+            <linkerLibFileItem>../Librdkafka/src/librdkafka.so</linkerLibFileItem>
+            <linkerLibFileItem>../../../../boost_1_66_0/stage/lib/libboost_filesystem.a</linkerLibFileItem>
+            <linkerLibFileItem>/usr/lib/x86_64-linux-gnu/libpthread.so</linkerLibFileItem>
+            <linkerLibFileItem>../trans_net/dist/Release/GNU-Linux/libtrans_net.a</linkerLibFileItem>
+            <linkerLibFileItem>../bsock_async/dist/Release/GNU-Linux/libbsock_async.a</linkerLibFileItem>
+            <linkerLibFileItem>/usr/local/cuda/lib64/libcudart.so</linkerLibFileItem>
+            <linkerLibFileItem>/usr/local/cuda/lib64/libnppc.so</linkerLibFileItem>
+            <linkerLibFileItem>/usr/local/cuda/lib64/libnppicc.so</linkerLibFileItem>
+            <linkerLibFileItem>/usr/local/cuda/lib64/libnppicom.so</linkerLibFileItem>
+            <linkerLibFileItem>/usr/local/cuda/lib64/libnppig.so</linkerLibFileItem>
+            <linkerLibFileItem>/usr/local/cuda/lib64/libnppisu.so</linkerLibFileItem>
+            <linkerLibFileItem>../NvPipe/libNvPipe.so</linkerLibFileItem>
+          </linkerLibItems>
+        </linkerTool>
+      </compileType>
+      <item path="../../include/CPUImageTranscoder.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="../../include/CameraParams.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="../../include/CortoTranscoder.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="../../include/CortoTranscoderExtra.h"
+            ex="false"
+            tool="3"
+            flavor2="0">
+      </item>
+      <item path="../../include/DracoTranscoder.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="../../include/DracoTranscoderExtra.h"
+            ex="false"
+            tool="3"
+            flavor2="0">
+      </item>
+      <item path="../../include/EnumToStr.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="../../include/GPUImageTranscoder.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="../../include/GPUVideoTranscoder.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="../../include/ImageTools.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="../../include/ImageTranscoder.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="../../include/MeshTranscoder.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="../../include/OpenctmTranscoder.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="../../include/OpenctmTranscoderExtra.h"
+            ex="false"
+            tool="3"
+            flavor2="0">
+      </item>
+      <item path="../../include/StopWatch.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="../../include/TranStats.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="../../include/TranStruct.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="../../include/Watchdog.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="../../include/customCTMLoadBuffer.h"
+            ex="false"
+            tool="3"
+            flavor2="0">
+      </item>
+      <item path="../../include/images_comp_type.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="../../include/images_processing_unit.h"
+            ex="false"
+            tool="3"
+            flavor2="0">
+      </item>
+      <item path="../../include/mesh_codec_type.h" ex="false" tool="3" flavor2="0">
+      </item>
+      <item path="../../include/networking_kafka_consumer.h"
+            ex="false"
+            tool="3"
+            flavor2="0">
+      </item>
+      <item path="../../include/networking_kafka_producer.h"
+            ex="false"
+            tool="3"
+            flavor2="0">
+      </item>
+      <item path="../../src/CPUImageTranscoder.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="../../src/CortoTranscoder.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="../../src/CortoTranscoderExtra.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="../../src/DracoTranscoder.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="../../src/DracoTranscoderExtra.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="../../src/GPUImageTranscoder.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="../../src/GPUVideoTranscoder.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="../../src/JPEGCompressor.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="../../src/NppJpegCoder.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="../../src/OpenctmTranscoder.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="../../src/OpenctmTranscoderExtra.cpp"
+            ex="false"
+            tool="1"
+            flavor2="0">
+      </item>
+      <item path="../../src/StopWatch.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="../../src/TranStats.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="../../src/TranStruct.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="../../src/stbimage_impl.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="../../src/tests/main_transcoder_multiple_qualities.cpp"
+            ex="false"
+            tool="1"
+            flavor2="0">
+      </item>
+    </conf>
+  </confs>
+</configurationDescriptor>

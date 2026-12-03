@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configurationDescriptor version="100">
+  <logicalFolder name="root" displayName="root" projectFiles="true" kind="ROOT">
+    <logicalFolder name="HeaderFiles"
+                   displayName="Header Files"
+                   projectFiles="true">
+    </logicalFolder>
+    <logicalFolder name="ResourceFiles"
+                   displayName="Resource Files"
+                   projectFiles="true">
+    </logicalFolder>
+    <logicalFolder name="SourceFiles"
+                   displayName="Source Files"
+                   projectFiles="true">
+      <itemPath>../../src/StopWatch.cpp</itemPath>
+      <itemPath>../../src/tests/certh_controller.cpp</itemPath>
+      <itemPath>../Gl3w/src/gl3w.c</itemPath>
+      <itemPath>../../deps/imgui-master/imgui.cpp</itemPath>
+      <itemPath>../../deps/imgui-master/imgui_demo.cpp</itemPath>
+      <itemPath>../../deps/imgui-master/imgui_draw.cpp</itemPath>
+      <itemPath>../../deps/imgui-master/examples/imgui_impl_glfw.cpp</itemPath>
+      <itemPath>../../deps/imgui-master/examples/imgui_impl_opengl3.cpp</itemPath>
+      <itemPath>../../deps/imgui-master/imgui_widgets.cpp</itemPath>
+    </logicalFolder>
+    <logicalFolder name="TestFiles"
+                   displayName="Test Files"
+                   projectFiles="false"
+                   kind="TEST_LOGICAL_FOLDER">
+    </logicalFolder>
+    <logicalFolder name="ExternalFiles"
+                   displayName="Important Files"
+                   projectFiles="false"
+                   kind="IMPORTANT_FILES_FOLDER">
+      <itemPath>Makefile</itemPath>
+    </logicalFolder>
+  </logicalFolder>
+  <projectmakefile>Makefile</projectmakefile>
+  <confs>
+    <conf name="Debug" type="1">
+      <toolsSet>
+        <compilerSet>default</compilerSet>
+        <dependencyChecking>true</dependencyChecking>
+        <rebuildPropChanged>false</rebuildPropChanged>
+      </toolsSet>
+      <compileType>
+        <cTool>
+          <incDir>
+            <pElem>../Gl3w/include</pElem>
+          </incDir>
+        </cTool>
+        <ccTool>
+          <standard>11</standard>
+          <incDir>
+            <pElem>../../deps/imgui-master</pElem>
+            <pElem>../../deps/imgui-master/examples</pElem>
+            <pElem>../Gl3w/include</pElem>
+            <pElem>../../deps/glfw-master/include</pElem>
+            <pElem>../../../../boost_1_66_0</pElem>
+            <pElem>../../include/socket</pElem>
+            <pElem>../../deps</pElem>
+            <pElem>../../include</pElem>
+          </incDir>
+        </ccTool>
+        <linkerTool>
+          <linkerLibItems>
+            <linkerLibFileItem>../../../../boost_1_66_0/stage/lib/libboost_system.a</linkerLibFileItem>
+            <linkerLibFileItem>../Glfw/src/libglfw3.a</linkerLibFileItem>
+            <linkerLibFileItem>/usr/lib/x86_64-linux-gnu/libpthread.so</linkerLibFileItem>
+            <linkerLibFileItem>../bsock_async/dist/Debug/GNU-Linux/libbsock_async.a</linkerLibFileItem>
+          </linkerLibItems>
+          <commandLine>-ldl -lX11</commandLine>
+        </linkerTool>
+      </compileType>
+      <item path="../../deps/imgui-master/examples/imgui_impl_glfw.cpp"
+            ex="false"
+            tool="1"
+            flavor2="0">
+      </item>
+      <item path="../../deps/imgui-master/examples/imgui_impl_opengl3.cpp"
+            ex="false"
+            tool="1"
+            flavor2="0">
+      </item>
+      <item path="../../deps/imgui-master/imgui.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="../../deps/imgui-master/imgui_demo.cpp"
+            ex="false"
+            tool="1"
+            flavor2="0">
+      </item>
+      <item path="../../deps/imgui-master/imgui_draw.cpp"
+            ex="false"
+            tool="1"
+            flavor2="0">
+      </item>
+      <item path="../../deps/imgui-master/imgui_widgets.cpp"
+            ex="false"
+            tool="1"
+            flavor2="0">
+      </item>
+      <item path="../../src/StopWatch.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="../../src/tests/certh_controller.cpp"
+            ex="false"
+            tool="1"
+            flavor2="0">
+      </item>
+      <item path="../Gl3w/src/gl3w.c" ex="false" tool="0" flavor2="0">
+      </item>
+    </conf>
+    <conf name="Release" type="1">
+      <toolsSet>
+        <compilerSet>default</compilerSet>
+        <dependencyChecking>true</dependencyChecking>
+        <rebuildPropChanged>false</rebuildPropChanged>
+      </toolsSet>
+      <compileType>
+        <cTool>
+          <developmentMode>5</developmentMode>
+          <incDir>
+            <pElem>../Gl3w/include</pElem>
+          </incDir>
+        </cTool>
+        <ccTool>
+          <developmentMode>5</developmentMode>
+          <standard>11</standard>
+          <incDir>
+            <pElem>../../deps/imgui-master</pElem>
+            <pElem>../../deps/imgui-master/examples</pElem>
+            <pElem>../Gl3w/include</pElem>
+            <pElem>../../deps/glfw-master/include</pElem>
+            <pElem>../../../../boost_1_66_0</pElem>
+            <pElem>../../include/socket</pElem>
+            <pElem>../../deps</pElem>
+            <pElem>../../include</pElem>
+          </incDir>
+        </ccTool>
+        <fortranCompilerTool>
+          <developmentMode>5</developmentMode>
+        </fortranCompilerTool>
+        <asmTool>
+          <developmentMode>5</developmentMode>
+        </asmTool>
+        <linkerTool>
+          <linkerLibItems>
+            <linkerLibFileItem>../../../../boost_1_66_0/stage/lib/libboost_system.a</linkerLibFileItem>
+            <linkerLibFileItem>../Glfw/src/libglfw3.a</linkerLibFileItem>
+            <linkerLibFileItem>/usr/lib/x86_64-linux-gnu/libpthread.so</linkerLibFileItem>
+            <linkerLibFileItem>../bsock_async/dist/Release/GNU-Linux/libbsock_async.a</linkerLibFileItem>
+          </linkerLibItems>
+          <commandLine>-ldl -lX11</commandLine>
+        </linkerTool>
+      </compileType>
+      <item path="../../deps/imgui-master/examples/imgui_impl_glfw.cpp"
+            ex="false"
+            tool="1"
+            flavor2="0">
+      </item>
+      <item path="../../deps/imgui-master/examples/imgui_impl_opengl3.cpp"
+            ex="false"
+            tool="1"
+            flavor2="0">
+      </item>
+      <item path="../../deps/imgui-master/imgui.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="../../deps/imgui-master/imgui_demo.cpp"
+            ex="false"
+            tool="1"
+            flavor2="0">
+      </item>
+      <item path="../../deps/imgui-master/imgui_draw.cpp"
+            ex="false"
+            tool="1"
+            flavor2="0">
+      </item>
+      <item path="../../deps/imgui-master/imgui_widgets.cpp"
+            ex="false"
+            tool="1"
+            flavor2="0">
+      </item>
+      <item path="../../src/StopWatch.cpp" ex="false" tool="1" flavor2="0">
+      </item>
+      <item path="../../src/tests/certh_controller.cpp"
+            ex="false"
+            tool="1"
+            flavor2="0">
+      </item>
+      <item path="../Gl3w/src/gl3w.c" ex="false" tool="0" flavor2="0">
+      </item>
+    </conf>
+  </confs>
+</configurationDescriptor>

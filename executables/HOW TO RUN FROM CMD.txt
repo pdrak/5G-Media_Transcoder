@@ -1,0 +1,1 @@
+$ export LD_LIBRARY_PATH=./;./transcoder_gpu "{\"gpu_node\":\"1\",\"_VNF_IDX\":\"1\",\"produce_profiles\":[0,1,2,4],\"send_broker_ip\":\"195.251.117.122\",\"send_broker_port\":\"9092\",\"metrics_broker_ip\":\"195.251.117.122\",\"metrics_broker_port\":\"9092\"}"

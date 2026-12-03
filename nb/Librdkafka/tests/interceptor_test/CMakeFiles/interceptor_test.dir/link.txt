@@ -1,0 +1,1 @@
+/usr/bin/cc  -fPIC   -shared -Wl,-soname,interceptor_test.so -o interceptor_test.so CMakeFiles/interceptor_test.dir/interceptor_test.c.o ../../src/librdkafka.so.1 -lpthread -ldl -Wl,-rpath,/home/drak/Git/Transcoder/nb/Librdkafka/src 

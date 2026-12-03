@@ -1,0 +1,4 @@
+/home/drak/Git/Transcoder/deps/Simd-master/prj/cmake/CMakeFiles/rebuild_cache.dir
+/home/drak/Git/Transcoder/deps/Simd-master/prj/cmake/CMakeFiles/Test.dir
+/home/drak/Git/Transcoder/deps/Simd-master/prj/cmake/CMakeFiles/edit_cache.dir
+/home/drak/Git/Transcoder/deps/Simd-master/prj/cmake/CMakeFiles/Simd.dir

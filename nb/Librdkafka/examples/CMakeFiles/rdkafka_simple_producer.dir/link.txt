@@ -1,0 +1,1 @@
+/usr/bin/cc     CMakeFiles/rdkafka_simple_producer.dir/rdkafka_simple_producer.c.o  -o rdkafka_simple_producer -rdynamic ../src/librdkafka.so.1 -lpthread -ldl -Wl,-rpath,/home/drak/Git/Transcoder/nb/Librdkafka/src 

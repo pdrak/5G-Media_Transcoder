@@ -1,0 +1,1 @@
+/usr/bin/c++   -O3 -DNDEBUG   CMakeFiles/nvpExampleMemory.dir/examples/memory.cpp.o  -o nvpExampleMemory -rdynamic libNvPipe.so.1.0.0 /usr/local/cuda/lib64/libcudart_static.a -lpthread -ldl -lrt /usr/local/cuda/lib64/libcudart_static.a -lpthread -ldl -lrt -lcuda -lnvcuvid -Wl,-rpath,/home/drak/Git/Transcoder/nb/NvPipe -L /usr/lib/nvidia-396

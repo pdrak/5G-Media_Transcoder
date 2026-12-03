@@ -1,0 +1,1 @@
+/usr/bin/cc     CMakeFiles/rdkafka_consumer_example.dir/rdkafka_consumer_example.c.o  -o rdkafka_consumer_example -rdynamic ../src/librdkafka.so.1 -lpthread -ldl -Wl,-rpath,/home/drak/Git/Transcoder/nb/Librdkafka/src 

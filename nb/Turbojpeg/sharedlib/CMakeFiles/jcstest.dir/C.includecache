@@ -1,0 +1,36 @@
+#IncludeRegexLine: ^[ 	]*#[ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/home/drak/Git/Transcoder/deps/libjpeg-turbo-master/jcstest.c
+stdio.h
+-
+jpeglib.h
+-
+jerror.h
+-
+setjmp.h
+-
+
+/home/drak/Git/Transcoder/deps/libjpeg-turbo-master/jerror.h
+
+/home/drak/Git/Transcoder/deps/libjpeg-turbo-master/jmorecfg.h
+
+/home/drak/Git/Transcoder/deps/libjpeg-turbo-master/jpegint.h
+
+/home/drak/Git/Transcoder/deps/libjpeg-turbo-master/jpeglib.h
+jconfig.h
+/home/drak/Git/Transcoder/deps/libjpeg-turbo-master/jconfig.h
+jmorecfg.h
+/home/drak/Git/Transcoder/deps/libjpeg-turbo-master/jmorecfg.h
+jpegint.h
+/home/drak/Git/Transcoder/deps/libjpeg-turbo-master/jpegint.h
+jerror.h
+/home/drak/Git/Transcoder/deps/libjpeg-turbo-master/jerror.h
+
+jconfig.h
+

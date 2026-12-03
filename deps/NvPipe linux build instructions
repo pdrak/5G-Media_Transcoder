@@ -1,0 +1,5 @@
+IT NEEDS DRIVER 396 !!!
+Use cmake and in configuration disable opengl support
+After generation, get in the folder and search for the link.txt files.
+At the end of them add "-L /usr/lib/nvidia-396" 
+Then make

@@ -1,0 +1,287 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{EA980A59-7862-3FD4-8C78-D9FEE3122FCE}</ProjectGuid>
+    <WindowsTargetPlatformVersion>10.0.16299.0</WindowsTargetPlatformVersion>
+    <Keyword>Win32Proj</Keyword>
+    <Platform>x64</Platform>
+    <ProjectName>ALL_BUILD</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>Utility</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v141</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">$(Platform)\$(Configuration)\$(ProjectName)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <Midl>
+      <AdditionalIncludeDirectories>D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\CMakeLists.txt">
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule D:/Drakoulis/Local/Git/Transcoder/deps/draco-master/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -HD:/Drakoulis/Local/Git/Transcoder/deps/draco-master -BD:/Drakoulis/Local/Git/Transcoder/vs/Draco --check-stamp-file D:/Drakoulis/Local/Git/Transcoder/vs/Draco/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:/Drakoulis/Local/Git/Transcoder/deps/draco-master/CMakeLists.txt;D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\CMakeLists.txt;D:\Drakoulis\Local\Git\Transcoder\vs\Draco\CMakeFiles\3.9.2\CMakeSystem.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeSystemSpecificInitialize.cmake;D:\Drakoulis\Local\Git\Transcoder\vs\Draco\CMakeFiles\3.9.2\CMakeCCompiler.cmake;D:\Drakoulis\Local\Git\Transcoder\vs\Draco\CMakeFiles\3.9.2\CMakeCXXCompiler.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Platform\WindowsPaths.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Platform\Windows-MSVC.cmake;D:\Drakoulis\Local\Git\Transcoder\vs\Draco\CMakeFiles\3.9.2\CMakeRCCompiler.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakePackageConfigHelpers.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\WriteBasicConfigVersionFile.cmake;D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\cmake\compiler_flags.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckCCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeCheckCompilerFlagCommonPatterns.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckCXXCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckCXXSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeCheckCompilerFlagCommonPatterns.cmake;D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\cmake\compiler_tests.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckCXXSourceCompiles.cmake;D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\cmake\sanitizers.cmake;D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\cmake\util.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\FindGit.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\FindGit.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\FindPackageMessage.cmake;D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\cmake\draco_version.cc.cmake;D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\cmake\draco_version.h.cmake;D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\cmake\DracoConfig.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\BasicConfigVersion-SameMajorVersion.cmake.in;D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\CMakeLists.txt;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\Drakoulis\Local\Git\Transcoder\vs\Draco\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule D:/Drakoulis/Local/Git/Transcoder/deps/draco-master/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -HD:/Drakoulis/Local/Git/Transcoder/deps/draco-master -BD:/Drakoulis/Local/Git/Transcoder/vs/Draco --check-stamp-file D:/Drakoulis/Local/Git/Transcoder/vs/Draco/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:/Drakoulis/Local/Git/Transcoder/deps/draco-master/CMakeLists.txt;D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\CMakeLists.txt;D:\Drakoulis\Local\Git\Transcoder\vs\Draco\CMakeFiles\3.9.2\CMakeSystem.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeSystemSpecificInitialize.cmake;D:\Drakoulis\Local\Git\Transcoder\vs\Draco\CMakeFiles\3.9.2\CMakeCCompiler.cmake;D:\Drakoulis\Local\Git\Transcoder\vs\Draco\CMakeFiles\3.9.2\CMakeCXXCompiler.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Platform\WindowsPaths.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Platform\Windows-MSVC.cmake;D:\Drakoulis\Local\Git\Transcoder\vs\Draco\CMakeFiles\3.9.2\CMakeRCCompiler.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakePackageConfigHelpers.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\WriteBasicConfigVersionFile.cmake;D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\cmake\compiler_flags.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckCCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeCheckCompilerFlagCommonPatterns.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckCXXCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckCXXSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeCheckCompilerFlagCommonPatterns.cmake;D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\cmake\compiler_tests.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckCXXSourceCompiles.cmake;D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\cmake\sanitizers.cmake;D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\cmake\util.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\FindGit.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\FindGit.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\FindPackageMessage.cmake;D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\cmake\draco_version.cc.cmake;D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\cmake\draco_version.h.cmake;D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\cmake\DracoConfig.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\BasicConfigVersion-SameMajorVersion.cmake.in;D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\CMakeLists.txt;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\Drakoulis\Local\Git\Transcoder\vs\Draco\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule D:/Drakoulis/Local/Git/Transcoder/deps/draco-master/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -HD:/Drakoulis/Local/Git/Transcoder/deps/draco-master -BD:/Drakoulis/Local/Git/Transcoder/vs/Draco --check-stamp-file D:/Drakoulis/Local/Git/Transcoder/vs/Draco/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:/Drakoulis/Local/Git/Transcoder/deps/draco-master/CMakeLists.txt;D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\CMakeLists.txt;D:\Drakoulis\Local\Git\Transcoder\vs\Draco\CMakeFiles\3.9.2\CMakeSystem.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeSystemSpecificInitialize.cmake;D:\Drakoulis\Local\Git\Transcoder\vs\Draco\CMakeFiles\3.9.2\CMakeCCompiler.cmake;D:\Drakoulis\Local\Git\Transcoder\vs\Draco\CMakeFiles\3.9.2\CMakeCXXCompiler.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Platform\WindowsPaths.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Platform\Windows-MSVC.cmake;D:\Drakoulis\Local\Git\Transcoder\vs\Draco\CMakeFiles\3.9.2\CMakeRCCompiler.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakePackageConfigHelpers.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\WriteBasicConfigVersionFile.cmake;D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\cmake\compiler_flags.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckCCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeCheckCompilerFlagCommonPatterns.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckCXXCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckCXXSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeCheckCompilerFlagCommonPatterns.cmake;D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\cmake\compiler_tests.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckCXXSourceCompiles.cmake;D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\cmake\sanitizers.cmake;D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\cmake\util.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\FindGit.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\FindGit.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\FindPackageMessage.cmake;D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\cmake\draco_version.cc.cmake;D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\cmake\draco_version.h.cmake;D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\cmake\DracoConfig.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\BasicConfigVersion-SameMajorVersion.cmake.in;D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\CMakeLists.txt;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\Drakoulis\Local\Git\Transcoder\vs\Draco\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule D:/Drakoulis/Local/Git/Transcoder/deps/draco-master/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -HD:/Drakoulis/Local/Git/Transcoder/deps/draco-master -BD:/Drakoulis/Local/Git/Transcoder/vs/Draco --check-stamp-file D:/Drakoulis/Local/Git/Transcoder/vs/Draco/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:/Drakoulis/Local/Git/Transcoder/deps/draco-master/CMakeLists.txt;D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\CMakeLists.txt;D:\Drakoulis\Local\Git\Transcoder\vs\Draco\CMakeFiles\3.9.2\CMakeSystem.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeSystemSpecificInitialize.cmake;D:\Drakoulis\Local\Git\Transcoder\vs\Draco\CMakeFiles\3.9.2\CMakeCCompiler.cmake;D:\Drakoulis\Local\Git\Transcoder\vs\Draco\CMakeFiles\3.9.2\CMakeCXXCompiler.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeSystemSpecificInformation.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeGenericSystem.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Platform\Windows.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Platform\WindowsPaths.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeCInformation.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Platform\Windows-MSVC-C.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Platform\Windows-MSVC.cmake;D:\Drakoulis\Local\Git\Transcoder\vs\Draco\CMakeFiles\3.9.2\CMakeRCCompiler.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeRCInformation.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeCXXInformation.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeLanguageInformation.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Compiler\MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Compiler\CMakeCommonCompilerMacros.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Platform\Windows-MSVC-CXX.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\Platform\Windows-MSVC.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeCommonLanguageInclude.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakePackageConfigHelpers.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\WriteBasicConfigVersionFile.cmake;D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\cmake\compiler_flags.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckCCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeCheckCompilerFlagCommonPatterns.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckCXXCompilerFlag.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckCXXSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CMakeCheckCompilerFlagCommonPatterns.cmake;D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\cmake\compiler_tests.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckCSourceCompiles.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\CheckCXXSourceCompiles.cmake;D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\cmake\sanitizers.cmake;D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\cmake\util.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\FindGit.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\FindPackageMessage.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\FindGit.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\FindPackageHandleStandardArgs.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\FindPackageMessage.cmake;D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\cmake\draco_version.cc.cmake;D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\cmake\draco_version.h.cmake;D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\cmake\DracoConfig.cmake;C:\Program Files\CMake\share\cmake-3.9\Modules\BasicConfigVersion-SameMajorVersion.cmake.in;D:\Drakoulis\Local\Git\Transcoder\deps\draco-master\CMakeLists.txt;%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\Drakoulis\Local\Git\Transcoder\vs\Draco\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="D:\Drakoulis\Local\Git\Transcoder\vs\Draco\ZERO_CHECK.vcxproj">
+      <Project>{FDF334B9-5544-3389-9B59-2892628926AF}</Project>
+      <Name>ZERO_CHECK</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\Drakoulis\Local\Git\Transcoder\vs\Draco\draco.vcxproj">
+      <Project>{62F4FBDC-64ED-37CA-B9F7-6A1610CCBA15}</Project>
+      <Name>draco</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\Drakoulis\Local\Git\Transcoder\vs\Draco\draco_attributes.vcxproj">
+      <Project>{87C95BFB-5B52-37C2-94AF-F141B7CC4E3A}</Project>
+      <Name>draco_attributes</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\Drakoulis\Local\Git\Transcoder\vs\Draco\draco_compression_attributes_dec.vcxproj">
+      <Project>{B0140F98-2D96-310C-8109-38DD0B388DA8}</Project>
+      <Name>draco_compression_attributes_dec</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\Drakoulis\Local\Git\Transcoder\vs\Draco\draco_compression_attributes_enc.vcxproj">
+      <Project>{8A59E91F-4059-34E6-96DB-85F740C7A472}</Project>
+      <Name>draco_compression_attributes_enc</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\Drakoulis\Local\Git\Transcoder\vs\Draco\draco_compression_attributes_pred_schemes_dec.vcxproj">
+      <Project>{3B1ACFE2-45A1-3238-B3C4-D892401DCB5B}</Project>
+      <Name>draco_compression_attributes_pred_schemes_dec</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\Drakoulis\Local\Git\Transcoder\vs\Draco\draco_compression_attributes_pred_schemes_enc.vcxproj">
+      <Project>{126780CE-44BE-320F-925F-A0737DA941C7}</Project>
+      <Name>draco_compression_attributes_pred_schemes_enc</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\Drakoulis\Local\Git\Transcoder\vs\Draco\draco_compression_decode.vcxproj">
+      <Project>{80265132-C8AF-3246-A9C7-EE5F04338670}</Project>
+      <Name>draco_compression_decode</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\Drakoulis\Local\Git\Transcoder\vs\Draco\draco_compression_encode.vcxproj">
+      <Project>{8BB2AF31-9320-38F7-8B5A-FCEE792EC162}</Project>
+      <Name>draco_compression_encode</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\Drakoulis\Local\Git\Transcoder\vs\Draco\draco_compression_mesh_dec.vcxproj">
+      <Project>{34D0715D-E568-3894-80C3-E284B3901A50}</Project>
+      <Name>draco_compression_mesh_dec</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\Drakoulis\Local\Git\Transcoder\vs\Draco\draco_compression_mesh_enc.vcxproj">
+      <Project>{E4E884CF-22DB-3975-8CA5-3B83C67F0418}</Project>
+      <Name>draco_compression_mesh_enc</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\Drakoulis\Local\Git\Transcoder\vs\Draco\draco_compression_point_cloud_dec.vcxproj">
+      <Project>{2BAF2D49-7BBF-384F-83DD-D7D389A50EC0}</Project>
+      <Name>draco_compression_point_cloud_dec</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\Drakoulis\Local\Git\Transcoder\vs\Draco\draco_compression_point_cloud_enc.vcxproj">
+      <Project>{0F848E45-7E53-3C73-ACCB-55C489B51475}</Project>
+      <Name>draco_compression_point_cloud_enc</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\Drakoulis\Local\Git\Transcoder\vs\Draco\draco_core.vcxproj">
+      <Project>{9C21E482-BD2B-34D8-9819-8004CF5E16AC}</Project>
+      <Name>draco_core</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\Drakoulis\Local\Git\Transcoder\vs\Draco\draco_core_bit_coders.vcxproj">
+      <Project>{C38C5AFE-E358-37BD-9A92-21F90113059F}</Project>
+      <Name>draco_core_bit_coders</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\Drakoulis\Local\Git\Transcoder\vs\Draco\draco_dec_config.vcxproj">
+      <Project>{274369C2-1574-3252-83BA-FE545C95EC79}</Project>
+      <Name>draco_dec_config</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\Drakoulis\Local\Git\Transcoder\vs\Draco\draco_decoder.vcxproj">
+      <Project>{F9A884B9-D709-3E62-87E5-3D43A15AAF65}</Project>
+      <Name>draco_decoder</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\Drakoulis\Local\Git\Transcoder\vs\Draco\draco_enc_config.vcxproj">
+      <Project>{AC2DCBD3-70C0-3CB0-817A-348D164460FF}</Project>
+      <Name>draco_enc_config</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\Drakoulis\Local\Git\Transcoder\vs\Draco\draco_encoder.vcxproj">
+      <Project>{95BD39B6-A744-3FA0-8FDB-FE78C39AA4A7}</Project>
+      <Name>draco_encoder</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\Drakoulis\Local\Git\Transcoder\vs\Draco\draco_io.vcxproj">
+      <Project>{42918533-8CF5-322B-AEA8-233C86526F0B}</Project>
+      <Name>draco_io</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\Drakoulis\Local\Git\Transcoder\vs\Draco\draco_mesh.vcxproj">
+      <Project>{1C9161C5-25F6-367B-8F7C-9D10F12CCED5}</Project>
+      <Name>draco_mesh</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\Drakoulis\Local\Git\Transcoder\vs\Draco\draco_metadata.vcxproj">
+      <Project>{F3F68E6B-624E-3E24-A1A0-E0BCA0DCF461}</Project>
+      <Name>draco_metadata</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\Drakoulis\Local\Git\Transcoder\vs\Draco\draco_metadata_dec.vcxproj">
+      <Project>{7032D337-2328-3344-BAF7-BD2A21C72C16}</Project>
+      <Name>draco_metadata_dec</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\Drakoulis\Local\Git\Transcoder\vs\Draco\draco_metadata_enc.vcxproj">
+      <Project>{A5364E31-3F49-3F04-9808-E048E22C31A9}</Project>
+      <Name>draco_metadata_enc</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\Drakoulis\Local\Git\Transcoder\vs\Draco\draco_point_cloud.vcxproj">
+      <Project>{CC9E8D7E-00E8-3B0E-91ED-B08476B0706A}</Project>
+      <Name>draco_point_cloud</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\Drakoulis\Local\Git\Transcoder\vs\Draco\draco_points_dec.vcxproj">
+      <Project>{03E86816-F0CA-3AAB-8635-E4361F4A531C}</Project>
+      <Name>draco_points_dec</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\Drakoulis\Local\Git\Transcoder\vs\Draco\draco_points_enc.vcxproj">
+      <Project>{EE80D504-130D-33A9-ACEA-0768912163BF}</Project>
+      <Name>draco_points_enc</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\Drakoulis\Local\Git\Transcoder\vs\Draco\draco_unity_plugin.vcxproj">
+      <Project>{04D487F8-C0D5-3B3B-89FA-1D86801C1FA1}</Project>
+      <Name>draco_unity_plugin</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\Drakoulis\Local\Git\Transcoder\vs\Draco\dracodec.vcxproj">
+      <Project>{957568AB-6D61-3BE1-A154-8B5E2CB360C6}</Project>
+      <Name>dracodec</Name>
+    </ProjectReference>
+    <ProjectReference Include="D:\Drakoulis\Local\Git\Transcoder\vs\Draco\dracoenc.vcxproj">
+      <Project>{5B819713-DB3C-3ADA-9A3E-2F3ED9EFDC5B}</Project>
+      <Name>dracoenc</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

@@ -1,0 +1,10 @@
+/home/drak/Git/Transcoder/nb/NvPipe/CMakeFiles/rebuild_cache.dir
+/home/drak/Git/Transcoder/nb/NvPipe/CMakeFiles/edit_cache.dir
+/home/drak/Git/Transcoder/nb/NvPipe/CMakeFiles/install/local.dir
+/home/drak/Git/Transcoder/nb/NvPipe/CMakeFiles/install/strip.dir
+/home/drak/Git/Transcoder/nb/NvPipe/CMakeFiles/NvPipe.dir
+/home/drak/Git/Transcoder/nb/NvPipe/CMakeFiles/nvpExampleFile.dir
+/home/drak/Git/Transcoder/nb/NvPipe/CMakeFiles/nvpExampleLossless.dir
+/home/drak/Git/Transcoder/nb/NvPipe/CMakeFiles/install.dir
+/home/drak/Git/Transcoder/nb/NvPipe/CMakeFiles/list_install_components.dir
+/home/drak/Git/Transcoder/nb/NvPipe/CMakeFiles/nvpExampleMemory.dir

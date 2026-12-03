@@ -1,0 +1,7 @@
+/home/drak/Git/Transcoder/nb/Gl3w/CMakeFiles/install.dir
+/home/drak/Git/Transcoder/nb/Gl3w/CMakeFiles/list_install_components.dir
+/home/drak/Git/Transcoder/nb/Gl3w/CMakeFiles/rebuild_cache.dir
+/home/drak/Git/Transcoder/nb/Gl3w/CMakeFiles/edit_cache.dir
+/home/drak/Git/Transcoder/nb/Gl3w/CMakeFiles/gl3w_gen.dir
+/home/drak/Git/Transcoder/nb/Gl3w/CMakeFiles/install/strip.dir
+/home/drak/Git/Transcoder/nb/Gl3w/CMakeFiles/install/local.dir

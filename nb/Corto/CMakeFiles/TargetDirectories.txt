@@ -1,0 +1,8 @@
+/home/drak/Git/Transcoder/nb/Corto/CMakeFiles/install.dir
+/home/drak/Git/Transcoder/nb/Corto/CMakeFiles/list_install_components.dir
+/home/drak/Git/Transcoder/nb/Corto/CMakeFiles/rebuild_cache.dir
+/home/drak/Git/Transcoder/nb/Corto/CMakeFiles/edit_cache.dir
+/home/drak/Git/Transcoder/nb/Corto/CMakeFiles/cortolib.dir
+/home/drak/Git/Transcoder/nb/Corto/CMakeFiles/install/local.dir
+/home/drak/Git/Transcoder/nb/Corto/CMakeFiles/cortoexe.dir
+/home/drak/Git/Transcoder/nb/Corto/CMakeFiles/install/strip.dir

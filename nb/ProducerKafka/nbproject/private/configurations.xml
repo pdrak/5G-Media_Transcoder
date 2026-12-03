@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configurationDescriptor version="100">
+  <projectmakefile>Makefile</projectmakefile>
+  <confs>
+    <conf name="Debug" type="1">
+      <toolsSet>
+        <developmentServer>localhost</developmentServer>
+        <platform>2</platform>
+      </toolsSet>
+      <dbx_gdbdebugger version="1">
+        <gdb_pathmaps>
+        </gdb_pathmaps>
+        <gdb_interceptlist>
+          <gdbinterceptoptions gdb_all="false" gdb_unhandled="true" gdb_unexpected="true"/>
+        </gdb_interceptlist>
+        <gdb_options>
+          <DebugOptions>
+          </DebugOptions>
+        </gdb_options>
+        <gdb_buildfirst gdb_buildfirst_overriden="false" gdb_buildfirst_old="false"/>
+      </dbx_gdbdebugger>
+      <nativedebugger version="1">
+        <engine>gdb</engine>
+      </nativedebugger>
+      <runprofile version="9">
+        <runcommandpicklist>
+          <runcommandpicklistitem>"${OUTPUT_PATH}" 0.0.0.0:32771 petros2 10 /home/drak/Git/Transcoder/testdata/_SpaceWars_Player1_Reconstruction_0.pay</runcommandpicklistitem>
+          <runcommandpicklistitem>"${OUTPUT_PATH}" 0.0.0.0:32768 petros2 10 /home/drak/Git/Transcoder/testdata/_SpaceWars_Player1_Reconstruction_0.pay</runcommandpicklistitem>
+          <runcommandpicklistitem>"${OUTPUT_PATH}" 0.0.0.0:32768 quality1 10 /home/drak/Git/Transcoder/testdata/_SpaceWars_Player1_Reconstruction_0.pay</runcommandpicklistitem>
+          <runcommandpicklistitem>"${OUTPUT_PATH}" 0.0.0.0:32769 test 10 /home/drak/Git/Transcoder/testdata/_SpaceWars_Player1_Reconstruction_0.pay</runcommandpicklistitem>
+          <runcommandpicklistitem>"${OUTPUT_PATH}" 0.0.0.0:32768 test 30 /home/drak/Git/Transcoder/testdata/_SpaceWars_Player1_Reconstruction_0.pay</runcommandpicklistitem>
+          <runcommandpicklistitem>"${OUTPUT_PATH}" 0.0.0.0:32768 test 100 /home/drak/Git/Transcoder/testdata/_SpaceWars_Player1_Reconstruction_0.pay</runcommandpicklistitem>
+          <runcommandpicklistitem>"${OUTPUT_PATH}" 0.0.0.0:32768 test 10 /home/drak/Git/Transcoder/testdata/_SpaceWars_Player1_Reconstruction_0.pay</runcommandpicklistitem>
+          <runcommandpicklistitem>"${OUTPUT_PATH}" 0.0.0.0:32768 test 10 1 /home/drak/Git/Transcoder/testdata/_SpaceWars_Player1_Reconstruction_0.pay</runcommandpicklistitem>
+          <runcommandpicklistitem>"${OUTPUT_PATH}" 195.251.117.134 test 11 1 /media/drak/Data/Drakoulis/Local/MyTemps/testdata/Kiki_960_540_Draco_Jpeg_50.pay</runcommandpicklistitem>
+          <runcommandpicklistitem>"${OUTPUT_PATH}" 195.251.117.134 test 10 1 /media/drak/Data/Drakoulis/Local/MyTemps/testdata/Kiki_960_540_Draco_Jpeg_50.pay</runcommandpicklistitem>
+        </runcommandpicklist>
+        <runcommand>"${OUTPUT_PATH}" 195.251.117.134 test 10 1 /media/drak/Data/Drakoulis/Local/MyTemps/testdata/Kiki_960_540_Draco_Jpeg_50.pay</runcommand>
+        <rundir></rundir>
+        <buildfirst>true</buildfirst>
+        <terminal-type>0</terminal-type>
+        <remove-instrumentation>0</remove-instrumentation>
+        <environment>
+        </environment>
+      </runprofile>
+    </conf>
+    <conf name="Release" type="1">
+      <toolsSet>
+        <developmentServer>localhost</developmentServer>
+        <platform>2</platform>
+      </toolsSet>
+      <dbx_gdbdebugger version="1">
+        <gdb_pathmaps>
+        </gdb_pathmaps>
+        <gdb_interceptlist>
+          <gdbinterceptoptions gdb_all="false" gdb_unhandled="true" gdb_unexpected="true"/>
+        </gdb_interceptlist>
+        <gdb_options>
+          <DebugOptions>
+          </DebugOptions>
+        </gdb_options>
+        <gdb_buildfirst gdb_buildfirst_overriden="false" gdb_buildfirst_old="false"/>
+      </dbx_gdbdebugger>
+      <nativedebugger version="1">
+        <engine>gdb</engine>
+      </nativedebugger>
+      <runprofile version="9">
+        <runcommandpicklist>
+          <runcommandpicklistitem>"${OUTPUT_PATH}" 195.251.117.134:32768 1_metrics 10 /home/drak/Git/Transcoder/testdata/.pay</runcommandpicklistitem>
+          <runcommandpicklistitem>"${OUTPUT_PATH}" 195.251.117.134 test 12 1 /media/drak/Data/Drakoulis/Local/MyTemps/testdata/Kiki_960_540_Draco_Jpeg_50.pay</runcommandpicklistitem>
+          <runcommandpicklistitem>"${OUTPUT_PATH}" 195.251.117.134 test 10 1 /media/drak/Data/Drakoulis/Local/MyTemps/testdata/Kiki_960_540_Draco_Jpeg_50.pay</runcommandpicklistitem>
+          <runcommandpicklistitem>"${OUTPUT_PATH}" 10.30.2.11 0_profile_0 10 1 /media/drak/Data/Drakoulis/Local/MyTemps/testdata/Kiki_960_540_Draco_Jpeg_50.pay</runcommandpicklistitem>
+          <runcommandpicklistitem>"${OUTPUT_PATH}" 10.30.2.11: 0_profile_0 10 1 /media/drak/Data/Drakoulis/Local/MyTemps/testdata/Kiki_960_540_Draco_Jpeg_50.pay</runcommandpicklistitem>
+          <runcommandpicklistitem>"${OUTPUT_PATH}" 10.30.2.11:30350 0_profile_0 10 /media/drak/Data/Drakoulis/Local/MyTemps/testdata/Kiki_960_540_Draco_Jpeg_50.pay</runcommandpicklistitem>
+          <runcommandpicklistitem>"${OUTPUT_PATH}" 10.30.2.11:30350 0_profile_0 10 1 /media/drak/Data/Drakoulis/Local/MyTemps/testdata/Kiki_960_540_Draco_Jpeg_50.pay</runcommandpicklistitem>
+          <runcommandpicklistitem>"${OUTPUT_PATH}" 10.30.2.12:30350 0_profile_0 10 1 /media/drak/Data/Drakoulis/Local/MyTemps/testdata/Kiki_960_540_Draco_Jpeg_50.pay</runcommandpicklistitem>
+          <runcommandpicklistitem>"${OUTPUT_PATH}" 10.30.2.61:30433 1_profile_0 10 1 /media/drak/Data/Drakoulis/Local/MyTemps/testdata/Kiki_960_540_Draco_Jpeg_50.pay</runcommandpicklistitem>
+          <runcommandpicklistitem>"${OUTPUT_PATH}" 10.30.2.55:31734 1_profile_0 10 1 /media/drak/Data/Drakoulis/Local/MyTemps/testdata/Kiki_960_540_Draco_Jpeg_50.pay</runcommandpicklistitem>
+        </runcommandpicklist>
+        <runcommand>"${OUTPUT_PATH}" 10.30.2.55:31734 1_profile_0 10 1 /media/drak/Data/Drakoulis/Local/MyTemps/testdata/Kiki_960_540_Draco_Jpeg_50.pay</runcommand>
+        <rundir></rundir>
+        <buildfirst>true</buildfirst>
+        <terminal-type>0</terminal-type>
+        <remove-instrumentation>0</remove-instrumentation>
+        <environment>
+        </environment>
+      </runprofile>
+    </conf>
+  </confs>
+</configurationDescriptor>

@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\Drakoulis\Local\Git\Transcoder\deps\libjpeg-turbo-master\CMakeLists.txt" />
+    <CustomBuild Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\3cf2cb4e6f7d668c57f769f3be9de56f\tarball.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\CMakeFiles\tarball" />
+    <None Include="D:\Drakoulis\Local\Git\Transcoder\vs\Turbojpeg\pkgscripts\maketarball" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{49961E54-1244-320F-A38F-F77A78276BB9}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
